@@ -9,7 +9,7 @@ library is needed. C++17 and Make are required.
 Run `make` to build and `make test` to run the native tests. The output is
 `Appeal_Default_2D_Top_Down_Mechanics.dll` on Windows or
 `Appeal_Default_2D_Top_Down_Mechanics.so` on Linux. Keep the project beneath
-`Resources/Modules/Appeal_Module_Mechanics/`. Windows users can run
+`Modules/Appeal_Module_Mechanics/`. Windows users can run
 `powershell -NoProfile -ExecutionPolicy Bypass -File Packaging/Windows/Install.ps1`.
 The installer builds in place; `-AppealResources <path>` copies the plugin to
 another installation. It does not install or rebuild the Mechanics module.
